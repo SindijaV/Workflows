@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "theme_version": 1,
+  "status": "approved",
+  "effective_from_month": "2023-08",
+  "monthly_reuse": "Reuse these approved theme IDs, names, definitions, and classification boundaries consistently for August 2023 and future reports.",
+  "change_control": "Check whether each newly observed topic fits an existing approved theme. Request explicit user approval for any uncovered candidate before adding it. Require explicit approval for other changes to the approved list or boundaries. Record the approved theme version used in each report.",
+  "evidence_source": {
+    "csv": "data/All_Beauty_reviews_2023-08.csv",
+    "sha256": "52fc635611224c37ed5a4d2b488bb3ae6e6379d0cb6b1cdb0070463f270a9ef5",
+    "text_column": "text",
+    "review_id_format": "R followed by the one-based CSV data record number after the header, before deduplication. For exact duplicates, use the first occurrence."
+  },
+  "themes": [
+    {
+      "id": "product_effectiveness",
+      "name": "Product effectiveness",
+      "definition": "Whether the product delivers its intended result, such as cleansing, moisturizing, or preventing sunburn.",
+      "classification_boundary": "Effectiveness concerns whether the product accomplishes its intended job. A sunscreen can prevent sunburn while leaving a visible white cast or feeling sticky, so its effectiveness, appearance, and feel can differ.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R64",
+          "excerpt": "helps my ingrown hairs and razor bumps!"
+        },
+        {
+          "review_id": "R189",
+          "excerpt": "Cleaned my scalp of dirt and extra oils."
+        },
+        {
+          "review_id": "R353",
+          "excerpt": "prevents sunburns"
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "name": "Appearance",
+      "definition": "Visible qualities such as color, finish, shine, and how naturally lashes or hair blend in.",
+      "classification_boundary": "Appearance concerns what the customer sees. Lashes can look natural while fitting poorly, and a finish can look glossy while feeling sticky. Visual appeal, physical fit, and tactile experience can vary independently.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R106",
+          "excerpt": "it’s give a natural look"
+        },
+        {
+          "review_id": "R342",
+          "excerpt": "it added just a tad of gold to my skin"
+        },
+        {
+          "review_id": "R353",
+          "excerpt": "There is no white cast"
+        }
+      ]
+    },
+    {
+      "id": "texture_and_feel",
+      "name": "Texture and feel",
+      "definition": "Softness, roughness, stickiness, greasiness, weight, and other tactile qualities.",
+      "classification_boundary": "This is the tactile experience of handling or wearing a product. A cream can feel heavy, spread easily, and cause no irritation. Those observations describe feel, application effort, and bodily response, respectively.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R55",
+          "excerpt": "This hair is very soft"
+        },
+        {
+          "review_id": "R60",
+          "excerpt": "It is so sticky and heavy."
+        },
+        {
+          "review_id": "R196",
+          "excerpt": "without the greasiness of a lot of other products"
+        }
+      ]
+    },
+    {
+      "id": "scent",
+      "name": "Scent",
+      "definition": "Fragrance character, intensity, and whether it smells as expected.",
+      "classification_boundary": "Scent concerns the character and strength of a smell while it is detectable. A fragrance can smell exactly as expected and still fade quickly. Its smell and its persistence are separate parts of the experience.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R17",
+          "excerpt": "Smells expensive and elegant"
+        },
+        {
+          "review_id": "R81",
+          "excerpt": "does NOT smell tropical or like the sea at all"
+        },
+        {
+          "review_id": "R139",
+          "excerpt": "smelled more like hand sanitizer than cologne"
+        }
+      ]
+    },
+    {
+      "id": "ease_of_use",
+      "name": "Ease of use",
+      "definition": "Effort, skill, time, or mess involved in applying, installing, styling, or removing a product.",
+      "classification_boundary": "Ease of use concerns what the customer has to do to get the result. A product can deliver the intended result after a difficult application, and an attachment can fit a dryer while still being awkward to install.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R104",
+          "excerpt": "it is easy to apply"
+        },
+        {
+          "review_id": "R312",
+          "excerpt": "This hair was easy to install and was easy to style"
+        },
+        {
+          "review_id": "R349",
+          "excerpt": "This product is not easy to apply"
+        }
+      ]
+    },
+    {
+      "id": "fit_and_compatibility",
+      "name": "Fit and compatibility",
+      "definition": "Whether a product’s size, length, or attachment suits the wearer or the equipment it is used with.",
+      "classification_boundary": "Fit concerns the physical match between the product and the person or equipment it is used with. A clip can fit the wearer’s hair and still slide later. The initial fit and the ability to stay in place answer different questions.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R111",
+          "excerpt": "it did not fit any hair dryer"
+        },
+        {
+          "review_id": "R167",
+          "excerpt": "Almost too long for my hair"
+        },
+        {
+          "review_id": "R206",
+          "excerpt": "True to length, same as descriptions"
+        }
+      ]
+    },
+    {
+      "id": "wear_and_staying_power",
+      "name": "Wear and staying power",
+      "definition": "How long a scent, finish, hold, or placement lasts during or after use, including fading, flaking, and slipping.",
+      "classification_boundary": "Staying power concerns how long an effect or placement persists after application. Makeup can look good initially and flake later, and a clip can slip while remaining intact. These changes concern performance over time during use.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R84",
+          "excerpt": "stays in place"
+        },
+        {
+          "review_id": "R126",
+          "excerpt": "It does not flake off"
+        },
+        {
+          "review_id": "R348",
+          "excerpt": "the scent doesn't last long was an issue for me"
+        }
+      ]
+    },
+    {
+      "id": "build_and_durability",
+      "name": "Build and durability",
+      "definition": "Material and construction quality, including cracking, breakage, and shedding with use.",
+      "classification_boundary": "This concerns the physical integrity of the item through handling and repeated use. A brush can apply makeup well and still crack after a month. The quality of its construction and the result it produces are separate judgments.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R30",
+          "excerpt": "I had this brush for only a month, and it cracked."
+        },
+        {
+          "review_id": "R55",
+          "excerpt": "the hair sheds a lot"
+        },
+        {
+          "review_id": "R319",
+          "excerpt": "The tools broke easily."
+        }
+      ]
+    },
+    {
+      "id": "tolerance_and_irritation",
+      "name": "Tolerance and irritation",
+      "definition": "Customer-reported reactions such as burning, rash, or swelling, including experiences with sensitive skin or eyes.",
+      "classification_boundary": "Tolerance concerns how the customer’s body responds to using the product. A formula can feel smooth and deliver its intended result while causing a rash. The reaction is a separate experience from the product’s texture and effectiveness.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R36",
+          "excerpt": "I broke out with a rash with this fragrance!!"
+        },
+        {
+          "review_id": "R47",
+          "excerpt": "causing swelling and irritation"
+        },
+        {
+          "review_id": "R70",
+          "excerpt": "these are the only ones that do not burn after a few days use."
+        }
+      ]
+    },
+    {
+      "id": "order_experience",
+      "name": "Order experience",
+      "definition": "Delivery timing, condition on arrival, seals and leaks, missing or incorrect items, and returns.",
+      "classification_boundary": "This concerns receiving the purchase and resolving problems with the order. A bottle arriving open describes the condition in which the customer received it. A bottle cracking after repeated use describes how the item held up.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R134",
+          "excerpt": "Very well wrapped, it arrived on time."
+        },
+        {
+          "review_id": "R135",
+          "excerpt": "product came clearly already used"
+        },
+        {
+          "review_id": "R291",
+          "excerpt": "Bottle open, serum everywhere because the bottle didn’t have a seal on."
+        }
+      ]
+    },
+    {
+      "id": "price_and_value",
+      "name": "Price and value",
+      "definition": "Price, affordability, savings, and whether the amount or quality received justifies the cost.",
+      "classification_boundary": "Value is the customer’s judgment of what they received for what they paid. A customer can find a product effective and well made while still considering it overpriced. The price changes the value judgment even when the product experience is the same.",
+      "supporting_excerpts": [
+        {
+          "review_id": "R104",
+          "excerpt": "you will save a lot of money"
+        },
+        {
+          "review_id": "R156",
+          "excerpt": "absolutely NOTHING justifies the price."
+        },
+        {
+          "review_id": "R170",
+          "excerpt": "Not a fan of the size to price ratio"
+        }
+      ]
+    }
+  ]
+}

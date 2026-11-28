@@ -1,0 +1,769 @@
+{
+  "schema_version": 2,
+  "month": "2023-09",
+  "method": "LLM interpretation of titles and bodies together. Python validates source IDs, exact evidence and coverage.",
+  "source": {
+    "csv": "data/All_Beauty_reviews_2023-09.csv",
+    "sha256": "a13836fa5bf5ca522f3e0900bf1b89069aaf30e7b9f725e4ab05363d4caaaaba",
+    "review_id_format": "R followed by the one-based CSV data record number after the header, before deduplication. For exact duplicates, use the first occurrence.",
+    "review_fields": [
+      "title",
+      "text"
+    ]
+  },
+  "approved_themes": {
+    "file": "config/approved_themes.json",
+    "theme_version": 1,
+    "sha256": "1c9dad11965123ec1710da8310fbb06528d9a378641ef5f2de1c58cf97aeeb7e"
+  },
+  "coverage": {
+    "source_records": 30,
+    "exact_duplicates_excluded": 1,
+    "reviews_processed": 29,
+    "reviews_classified": 25,
+    "total_classifications": 40,
+    "reviews_with_multiple_themes": 10,
+    "reviews_without_supported_theme": 3,
+    "reviews_without_classification": 4,
+    "reviews_with_uncertainty": 2,
+    "uncertain_review_ids": [
+      "R13",
+      "R18"
+    ]
+  },
+  "excluded_duplicate_review_ids": [
+    "R16"
+  ],
+  "analysis_configuration": "config/sentiment_analysis.json",
+  "theme_review": {
+    "candidate": "Ingredients and perceived safety",
+    "decision": "not approved for September 2023; retained as a potential future theme",
+    "supporting_reviews": [
+      {
+        "review_id": "R2",
+        "supporting_passages": [
+          {
+            "field": "text",
+            "passage": "I liked this product because it’s a more natural way to keep rodents away."
+          }
+        ],
+        "note": "The body gives a preference and no observed result. The title claims deterrence but gives no account of what actually happened. Price and value is independently supported."
+      },
+      {
+        "review_id": "R22",
+        "supporting_passages": [
+          {
+            "field": "text",
+            "passage": "we were looking for some safe and efficient way to keep the mice away."
+          }
+        ],
+        "note": "Safety is a desired property rather than a reported reaction. Effectiveness is independently supported by the observation of no new nest so far."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "review_id": "R1",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Works Wonder"
+            }
+          ],
+          "explanation": "The title reports that the product works well."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R2",
+      "classifications": [
+        {
+          "theme_id": "price_and_value",
+          "sentiment": "negative",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "I wish they put more of the product for the price."
+            }
+          ],
+          "explanation": "The reviewer wanted more product for the price."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R3",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Works Great!"
+            }
+          ],
+          "explanation": "The title explicitly reports good performance."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R4",
+      "classifications": [],
+      "uncertainties": [],
+      "status": "no_supported_theme",
+      "reason": "General preference and repeat purchase without a specific approved aspect."
+    },
+    {
+      "review_id": "R5",
+      "classifications": [
+        {
+          "theme_id": "fit_and_compatibility",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Snug fit"
+            },
+            {
+              "field": "text",
+              "passage": "This thing fits on nice, easy, and snug."
+            }
+          ],
+          "explanation": "The fit is described as snug and favorable."
+        },
+        {
+          "theme_id": "ease_of_use",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "This thing fits on nice, easy, and snug."
+            }
+          ],
+          "explanation": "The reviewer describes putting it on easily."
+        },
+        {
+          "theme_id": "texture_and_feel",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "The inside is real soft and easy on my curly hair."
+            }
+          ],
+          "explanation": "The soft lining feels gentle on curly hair."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R6",
+      "classifications": [
+        {
+          "theme_id": "texture_and_feel",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Very soft"
+            }
+          ],
+          "explanation": "The hair bundles feel soft."
+        },
+        {
+          "theme_id": "ease_of_use",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "easy to handle."
+            }
+          ],
+          "explanation": "The bundles are easy to handle."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R7",
+      "classifications": [
+        {
+          "theme_id": "appearance",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Super cute for party"
+            }
+          ],
+          "explanation": "The title praises how cute the items look."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R8",
+      "classifications": [
+        {
+          "theme_id": "order_experience",
+          "sentiment": "negative",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Lo unico que a nivel del panty viene rota"
+            }
+          ],
+          "explanation": "The Spanish review says the panty area of the tights arrived torn."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R9",
+      "classifications": [
+        {
+          "theme_id": "build_and_durability",
+          "sentiment": "negative",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Super Thin"
+            },
+            {
+              "field": "text",
+              "passage": "Not great quality at all."
+            }
+          ],
+          "explanation": "The title describes thin material and the body explicitly criticizes its quality."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R10",
+      "classifications": [],
+      "uncertainties": [],
+      "status": "no_supported_theme",
+      "reason": "General approval without a specific approved aspect."
+    },
+    {
+      "review_id": "R11",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "My hair looks and feels much more hydrated and healthier!"
+            }
+          ],
+          "explanation": "The reviewer observes more hydration and healthier hair after use."
+        },
+        {
+          "theme_id": "appearance",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "My hair looks and feels much more hydrated and healthier!"
+            }
+          ],
+          "explanation": "The reviewer describes a visibly healthier result."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R12",
+      "classifications": [
+        {
+          "theme_id": "build_and_durability",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Very nice quality comb"
+            }
+          ],
+          "explanation": "The reviewer explicitly praises the comb’s quality."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R13",
+      "classifications": [
+        {
+          "theme_id": "ease_of_use",
+          "sentiment": "negative",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Much harder than they made it look in the video"
+            }
+          ],
+          "explanation": "The tool was harder to use than demonstrated."
+        },
+        {
+          "theme_id": "order_experience",
+          "sentiment": "neutral",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Returned it."
+            }
+          ],
+          "explanation": "The title records a return without evaluating the return process."
+        }
+      ],
+      "uncertainties": [
+        {
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Wouldn't curl my hair or I couldn't figure out how to use it correctly"
+            }
+          ],
+          "explanation": "The review reports the failed attempt but explicitly leaves open whether the tool failed or the user could not operate it. Ease of use is independently supported."
+        }
+      ],
+      "status": "classified"
+    },
+    {
+      "review_id": "R14",
+      "classifications": [
+        {
+          "theme_id": "texture_and_feel",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Brush’s are very smooth"
+            }
+          ],
+          "explanation": "The brushes are described as pleasantly smooth."
+        },
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Brush’s are very smooth and nice work"
+            }
+          ],
+          "explanation": "The reviewer compliments the work the brushes do."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R15",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Works well!"
+            }
+          ],
+          "explanation": "The review explicitly says the product works well."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R17",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "It works effectively"
+            },
+            {
+              "field": "text",
+              "passage": "Help as a repellent"
+            }
+          ],
+          "explanation": "The title reports that it works and the body identifies repelling as the function."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R18",
+      "classifications": [],
+      "uncertainties": [
+        {
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "The it really strong, lasted for 6 days"
+            }
+          ],
+          "explanation": "The passage does not identify what was strong or whether the six days refer to wear, a result, or the item itself."
+        }
+      ],
+      "status": "uncertain",
+      "reason": "The aspect and meaning of the duration are unclear."
+    },
+    {
+      "review_id": "R19",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "This item works as described and kept all rodents away!"
+            }
+          ],
+          "explanation": "The reviewer reports that rodents were kept away."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R20",
+      "classifications": [
+        {
+          "theme_id": "scent",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Good smelling product"
+            }
+          ],
+          "explanation": "The title explicitly praises the smell. The body gives a hoped-for result only."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R21",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Works well!"
+            },
+            {
+              "field": "text",
+              "passage": "Works well!!"
+            }
+          ],
+          "explanation": "Both fields describe good performance."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R22",
+      "classifications": [
+        {
+          "theme_id": "scent",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "It has strong, but pleasant mint smell"
+            }
+          ],
+          "explanation": "The reviewer explicitly calls the strong mint smell pleasant."
+        },
+        {
+          "theme_id": "order_experience",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "It came in a convenient, small tin box."
+            }
+          ],
+          "explanation": "The reviewer praises the container the product came in."
+        },
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "I’m not been using it for a long time yet, but no mice nest under the hood so far."
+            }
+          ],
+          "explanation": "No new nest has appeared under the hood so far in the reviewer’s actual use."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R23",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "I can say that the repellent works."
+            },
+            {
+              "field": "text",
+              "passage": "So far I feel the problem has been eliminated!"
+            }
+          ],
+          "explanation": "The reviewer reports that the repellent worked and the problem appears to be gone."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R24",
+      "classifications": [
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Worked great in my car."
+            }
+          ],
+          "explanation": "The reviewer reports that it worked in their car."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R25",
+      "classifications": [
+        {
+          "theme_id": "texture_and_feel",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "It’s very light weight"
+            },
+            {
+              "field": "text",
+              "passage": "Doesn’t make your hair feel crunchy or sticky."
+            }
+          ],
+          "explanation": "The hairspray feels lightweight and leaves hair free of crunchiness or stickiness."
+        },
+        {
+          "theme_id": "scent",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "smells really good."
+            }
+          ],
+          "explanation": "The reviewer likes the smell."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R26",
+      "classifications": [
+        {
+          "theme_id": "ease_of_use",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Very easy to use."
+            },
+            {
+              "field": "text",
+              "passage": "It's so easy to apply that the natural fading won't be hard to touch up."
+            }
+          ],
+          "explanation": "Application and follow-up touch-ups are described as easy."
+        },
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "The results are exactly as described in the instruction."
+            },
+            {
+              "field": "text",
+              "passage": "achieved the results I wanted."
+            }
+          ],
+          "explanation": "The product delivered the described and desired result after a second application."
+        },
+        {
+          "theme_id": "appearance",
+          "sentiment": "mixed",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "It wasn't quite dark enough so I applied a second time and achieved the results I wanted."
+            }
+          ],
+          "explanation": "The initial color was too light, while the second application achieved the desired shade."
+        },
+        {
+          "theme_id": "wear_and_staying_power",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "I have not seen any fading in a week"
+            }
+          ],
+          "explanation": "The reviewer observed no fading for a week."
+        },
+        {
+          "theme_id": "price_and_value",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "I used half a capsule and it was plenty."
+            }
+          ],
+          "explanation": "A small amount was enough for the intended job."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R27",
+      "classifications": [
+        {
+          "theme_id": "ease_of_use",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "title",
+              "passage": "Muy practico"
+            },
+            {
+              "field": "text",
+              "passage": "es bastante práctico"
+            }
+          ],
+          "explanation": "The Spanish review describes the tool as practical when doing nails."
+        },
+        {
+          "theme_id": "product_effectiveness",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "de verdad que ayuda bastante al momento de arregalarte las uñas."
+            }
+          ],
+          "explanation": "The Spanish review says the tool genuinely helps when doing nails."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R28",
+      "classifications": [
+        {
+          "theme_id": "price_and_value",
+          "sentiment": "positive",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "Last forever, cheap"
+            }
+          ],
+          "explanation": "The shampoo is described as inexpensive and lasting a long time as a purchase."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    },
+    {
+      "review_id": "R29",
+      "classifications": [],
+      "uncertainties": [],
+      "status": "no_supported_theme",
+      "reason": "General satisfaction without naming a specific approved aspect."
+    },
+    {
+      "review_id": "R30",
+      "classifications": [
+        {
+          "theme_id": "order_experience",
+          "sentiment": "negative",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "The wig is not real."
+            },
+            {
+              "field": "text",
+              "passage": "i waited almost two weeks"
+            }
+          ],
+          "explanation": "The customer reports a long wait and believes the wig received was not genuine."
+        },
+        {
+          "theme_id": "price_and_value",
+          "sentiment": "negative",
+          "supporting_passages": [
+            {
+              "field": "text",
+              "passage": "It’s sad how you work hard for your money. For someone to just take it smh"
+            }
+          ],
+          "explanation": "The reviewer expresses dissatisfaction with having spent money on the purchase."
+        }
+      ],
+      "uncertainties": [],
+      "status": "classified"
+    }
+  ]
+}

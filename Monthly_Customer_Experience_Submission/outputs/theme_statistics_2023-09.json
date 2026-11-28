@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "month": "2023-09",
+  "theme_version": 1,
+  "coverage": {
+    "reviews_processed": 29,
+    "reviews_classified": 25,
+    "reviews_with_multiple_themes": 10,
+    "reviews_without_classification": 4,
+    "total_classifications": 40
+  },
+  "denominators": {
+    "review_percent": "All unique reviews in the monthly sentiment file.",
+    "sentiment_percent": "Reviews with a classification for that theme.",
+    "note": "Reviews may mention multiple themes, so theme shares may sum to more than 100%."
+  },
+  "themes": [
+    {
+      "theme_id": "product_effectiveness",
+      "name": "Product effectiveness",
+      "review_count": 13,
+      "review_percent": 44.827586206896555,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 13,
+          "percent": 100.0
+        },
+        "negative": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "theme_id": "appearance",
+      "name": "Appearance",
+      "review_count": 3,
+      "review_percent": 10.344827586206897,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 2,
+          "percent": 66.66666666666667
+        },
+        "negative": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 1,
+          "percent": 33.333333333333336
+        }
+      }
+    },
+    {
+      "theme_id": "texture_and_feel",
+      "name": "Texture and feel",
+      "review_count": 4,
+      "review_percent": 13.793103448275861,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 4,
+          "percent": 100.0
+        },
+        "negative": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "theme_id": "scent",
+      "name": "Scent",
+      "review_count": 3,
+      "review_percent": 10.344827586206897,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 3,
+          "percent": 100.0
+        },
+        "negative": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "theme_id": "ease_of_use",
+      "name": "Ease of use",
+      "review_count": 5,
+      "review_percent": 17.24137931034483,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 4,
+          "percent": 80.0
+        },
+        "negative": {
+          "count": 1,
+          "percent": 20.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "theme_id": "fit_and_compatibility",
+      "name": "Fit and compatibility",
+      "review_count": 1,
+      "review_percent": 3.4482758620689653,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 1,
+          "percent": 100.0
+        },
+        "negative": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "theme_id": "wear_and_staying_power",
+      "name": "Wear and staying power",
+      "review_count": 1,
+      "review_percent": 3.4482758620689653,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 1,
+          "percent": 100.0
+        },
+        "negative": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "theme_id": "build_and_durability",
+      "name": "Build and durability",
+      "review_count": 2,
+      "review_percent": 6.896551724137931,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 1,
+          "percent": 50.0
+        },
+        "negative": {
+          "count": 1,
+          "percent": 50.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "theme_id": "tolerance_and_irritation",
+      "name": "Tolerance and irritation",
+      "review_count": 0,
+      "review_percent": 0.0,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 0,
+          "percent": null
+        },
+        "negative": {
+          "count": 0,
+          "percent": null
+        },
+        "neutral": {
+          "count": 0,
+          "percent": null
+        },
+        "mixed": {
+          "count": 0,
+          "percent": null
+        }
+      }
+    },
+    {
+      "theme_id": "order_experience",
+      "name": "Order experience",
+      "review_count": 4,
+      "review_percent": 13.793103448275861,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 1,
+          "percent": 25.0
+        },
+        "negative": {
+          "count": 2,
+          "percent": 50.0
+        },
+        "neutral": {
+          "count": 1,
+          "percent": 25.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "theme_id": "price_and_value",
+      "name": "Price and value",
+      "review_count": 4,
+      "review_percent": 13.793103448275861,
+      "sentiment_distribution": {
+        "positive": {
+          "count": 2,
+          "percent": 50.0
+        },
+        "negative": {
+          "count": 2,
+          "percent": 50.0
+        },
+        "neutral": {
+          "count": 0,
+          "percent": 0.0
+        },
+        "mixed": {
+          "count": 0,
+          "percent": 0.0
+        }
+      }
+    }
+  ],
+  "source": {
+    "sentiment_json": "outputs/sentiment_2023-09.json",
+    "approved_themes_json": "config/approved_themes.json"
+  }
+}

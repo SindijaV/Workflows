@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "approved_themes_file": "config/approved_themes.json",
+  "review_fields": ["title", "text"],
+  "sentiment_labels": ["positive", "negative", "neutral", "mixed"],
+  "classification_keys": ["review_id", "theme_id"],
+  "supporting_passage_keys": ["field", "passage"],
+  "duplicate_policy": "Keep the first occurrence of an exact duplicate CSV record.",
+  "neutral_rule": "Require a concrete observation about an approved aspect with no clear positive or negative evaluation. Generic praise, a product name, and intended use alone do not qualify.",
+  "uncertainty_rule": "Record ambiguous aspects for manual inspection. Keep any other classifications supported by the review."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "month": "2023-09",
+  "source_csv": "data/All_Beauty_reviews_2023-09.csv",
+  "quality": {
+    "input_rows": 30,
+    "exact_duplicate_rows_excluded": 1,
+    "missing_ratings": 0,
+    "invalid_ratings": 0,
+    "missing_fields_in_accepted_reviews": {
+      "text": 1
+    },
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 24
+    }
+  },
+  "metrics": {
+    "total_reviews": 29,
+    "valid_ratings": 29,
+    "average_rating": 4.620689655172414,
+    "low_rating_count": 2,
+    "low_rating_percent": 6.896551724137931
+  },
+  "previous_month": "2023-08",
+  "month_to_month_changes": {
+    "total_reviews": -309,
+    "average_rating": 0.45796776168128955,
+    "low_rating_count": -56,
+    "low_rating_percentage_points": -10.263211589471537
+  }
+}
